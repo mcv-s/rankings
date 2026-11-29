@@ -628,5 +628,16 @@
       "Drama",
       "Family"
     ]
+  },
+  "The Hunger Games": {
+    "description": "In a dystopian society, the Capitol forces each district to send two young tributes into a televised fight to the death. A girl volunteers to take her sister’s place, beginning a struggle for survival and defiance.",
+    "poster": "https://image.tmdb.org/t/p/w780/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
+    "release_date": "2012-03-12",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action",
+      "Thriller"
+    ]
   }
 }
