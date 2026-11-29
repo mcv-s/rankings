@@ -639,5 +639,15 @@
       "Action",
       "Thriller"
     ]
+  },
+  "Captain America: The First Avenger": {
+    "description": "During World War II, a frail young man is transformed into a super-soldier and joins the war effort. He must confront a ruthless enemy leader whose organization plans to use a mysterious device to pursue world domination.",
+    "poster": "https://image.tmdb.org/t/p/w780/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+    "release_date": "2011-07-22",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ]
   }
 }
