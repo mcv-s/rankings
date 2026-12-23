@@ -649,5 +649,15 @@
       "Adventure",
       "Science Fiction"
     ]
+  },
+  "Project Hail Mary": {
+    "description": "A science teacher wakes aboard a spaceship light-years from home with no memory of who he is or how he got there. As he pieces together his mission, he must use science and ingenuity to investigate a mysterious substance threatening the sun and life on Earth.",
+    "poster": "https://image.tmdb.org/t/p/w780/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+    "release_date": "2026-03-15",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Comedy"
+    ]
   }
 }
