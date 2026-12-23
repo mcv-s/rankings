@@ -659,5 +659,15 @@
       "Adventure",
       "Comedy"
     ]
+  },
+  "Pixels": {
+    "description": "A group of video game experts is recruited by the military to fight 1980s-era video game characters attacking New York.",
+    "poster": "https://image.tmdb.org/t/p/w780/d26S5EfVXLNxRXqyFy1yyl3qRq3.jpg",
+    "release_date": "2015-07-16",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Science Fiction"
+    ]
   }
 }
