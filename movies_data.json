@@ -669,5 +669,15 @@
       "Comedy",
       "Science Fiction"
     ]
+  },
+  "Santa Claus: The Movie": {
+    "description": "A village toymaker fulfills his destiny after meeting an expert elf at the North Pole and becomes Santa Claus. In the present day, an overworked Santa faces trouble when a disgruntled elf leaves for New York and joins a struggling toy company run by a scheming businessman.",
+    "poster": "https://image.tmdb.org/t/p/w780/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg",
+    "release_date": "1985-10-29",
+    "genres": [
+      "Family",
+      "Fantasy",
+      "Adventure"
+    ]
   }
 }
