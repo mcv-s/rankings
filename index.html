@@ -1311,6 +1311,25 @@
             text-transform: uppercase;
         }
 
+        .rating-stars {
+            position: relative;
+            display: inline-block;
+            color: #737782;
+            font-size: 14px;
+        }
+
+        .rating-stars::after {
+            content: "★★★★★";
+            position: absolute;
+            inset: 0;
+            color: #ffd45a;
+            clip-path: inset(0 calc(100% - var(--rating-fill, 0%)) 0 0);
+        }
+
+        .rating-stars[hidden] {
+            display: none;
+        }
+
         .detail-value {
             margin-top: 1px;
 
@@ -1810,7 +1829,7 @@
                     ⌕
                 </div>
 
-                <input id="searchInput" class="search" type="search" placeholder="Search movies..." autocomplete="off">
+                <input id="searchInput" class="search" type="search" placeholder="Title, tag, or studio" aria-label="Search movies by title, tag, or studio" autocomplete="off">
 
             </div>
 
@@ -1986,9 +2005,19 @@
                     <div class="detail-label">
                         Genre
                     </div>
+                    <div class="detail-value" id="modalGenres">Unknown</div>
 
+                </div>
+
+
+                <div class="detail">
+
+                    <div class="detail-label">
+                        Audience Rating
+                    </div>
                     <div class="detail-value">
-                        Placeholder
+                        <span class="rating-stars" id="modalStars" aria-hidden="true" hidden>★★★★★</span>
+                        <span id="modalRating">Unrated</span>
                     </div>
 
                 </div>
@@ -1997,26 +2026,15 @@
                 <div class="detail">
 
                     <div class="detail-label">
-                        Rating
+                        Studio
                     </div>
-
-                    <div class="detail-value">
-                        ★★★★★
-                    </div>
+                    <div class="detail-value" id="modalStudio">Unknown</div>
 
                 </div>
 
-
-                <div class="detail">
-
-                    <div class="detail-label">
-                        Status
-                    </div>
-
-                    <div class="detail-value">
-                        Ranked
-                    </div>
-
+                <div class="detail" id="modalTagsDetail" hidden>
+                    <div class="detail-label">Tags</div>
+                    <div class="detail-value" id="modalTags"></div>
                 </div>
 
             </div>
@@ -2131,6 +2149,26 @@
 
 
 
+        function renderMovieMetadata(data) {
+            document.getElementById("modalGenres").textContent =
+                data.genres?.join(", ") || "Unknown";
+            document.getElementById("modalStudio").textContent =
+                data.studio || "Unknown";
+
+            const tags = data.tags?.join(", ") || "";
+            document.getElementById("modalTagsDetail").hidden = !tags;
+            document.getElementById("modalTags").textContent = tags;
+
+            const { rating, rating_source: source } = data;
+            const hasRating = Number.isFinite(rating) && rating >= 0 && rating <= 10;
+            const stars = document.getElementById("modalStars");
+            stars.hidden = !hasRating;
+            stars.style.setProperty("--rating-fill", hasRating ? (rating * 10) + "%" : "0%");
+            document.getElementById("modalRating").textContent = hasRating
+                ? rating.toFixed(1) + "/10" + (source ? " · " + source : "")
+                : "Unrated";
+        }
+
         function openMovie(index) {
 
             if (editing) {
@@ -2149,6 +2187,8 @@
 
             const data =
                 movieData[cleanMovieTitle(title)] || {};
+
+            renderMovieMetadata(data);
 
 
             const modal =
@@ -2334,6 +2374,8 @@
             const data =
                 movieData[cleanMovieTitle(title)];
 
+            renderMovieMetadata(data || {});
+
 
             const modal =
                 document.getElementById(
@@ -2499,6 +2541,14 @@
            RENDER MOVIES
         ========================================================= */
 
+        function matchesMovieSearch(title, query) {
+            const name = cleanMovieTitle(title);
+            const { studio, tags = [] } = movieData[name] || {};
+            return [name, studio, ...tags].some(
+                value => typeof value === "string" && value.toLowerCase().includes(query)
+            );
+        }
+
         function renderMovies() {
 
             if (
@@ -2534,14 +2584,7 @@
                         })
                     )
                     .filter(
-                        movie =>
-                            movie.title
-                                    .replace(
-                                        /\s*-\s*(?:watchlist|unranked)\s*$/i,
-                                        ""
-                                    )
-                                .toLowerCase()
-                                .includes(search)
+                        movie => matchesMovieSearch(movie.title, search)
                     );
 
 
@@ -3179,11 +3222,7 @@
             movies.forEach(
                 (movie, index) => {
 
-                    if (
-                        movie
-                            .toLowerCase()
-                            .includes(search)
-                    ) {
+                    if (matchesMovieSearch(movie, search)) {
 
                         selectedMovies.add(
                             index
