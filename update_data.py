@@ -1,289 +1,156 @@
 import json
 import os
 import re
-import sys
 from pathlib import Path
 
 import requests
 
 
-# ============================================================
-# CONFIG
-# ============================================================
-
 MOVIES_FILE = Path("movies_list.txt")
 DATA_FILE = Path("movies_data.json")
-
-API_KEY = os.environ.get("API_KEY")
-
-SEARCH_URL = "https://api.watchmode.com/v1/search/"
-DETAIL_URL = "https://api.watchmode.com/v1/title/{title_id}/details/"
-
-SUFFIX_PATTERN = re.compile(
-    r"\s*-\s*(?:watchlist|unranked)\s*$",
-    re.IGNORECASE
-)
+WATCHMODE_URL = "https://api.watchmode.com/v1"
+WIKIDATA_URL = "https://query.wikidata.org/sparql"
+SUFFIX_PATTERN = re.compile(r"\s*-\s*(?:watchlist|unranked)\s*$", re.IGNORECASE)
+YEAR_PATTERN = re.compile(r"(.+?)[\s:(]+((?:18|19|20)\d{2})\)?$")
 
 
 def clean_movie_name(name):
-    """Remove a supported list marker from the end of a movie name."""
-
     return SUFFIX_PATTERN.sub("", name).strip()
 
 
-# ============================================================
-# VALIDATE API KEY
-# ============================================================
-
-if not API_KEY:
-    print("ERROR: API_KEY environment variable is not set.")
-    sys.exit(1)
-
-
-# ============================================================
-# READ MOVIE LIST
-# ============================================================
-
-if not MOVIES_FILE.exists():
-    print(f"ERROR: {MOVIES_FILE} does not exist.")
-    sys.exit(1)
-
-
-with MOVIES_FILE.open("r", encoding="utf-8") as file:
-    movies = [
-        clean_movie_name(line)
-        for line in file
-        if line.strip()
-    ]
-
-
-print(f"Found {len(movies)} movies in {MOVIES_FILE}")
-
-
-# ============================================================
-# READ EXISTING JSON
-# ============================================================
-
-if DATA_FILE.exists():
-    try:
-        with DATA_FILE.open("r", encoding="utf-8") as file:
-            movie_data = json.load(file)
-
-        if not isinstance(movie_data, dict):
-            print("ERROR: movies_data.json must contain a JSON object.")
-            sys.exit(1)
-
-    except json.JSONDecodeError:
-        print("ERROR: movies_data.json contains invalid JSON.")
-        sys.exit(1)
-
-else:
-    print("movies_data.json does not exist. Creating a new one.")
-    movie_data = {}
-
-
-# Remove old suffixes from existing JSON keys before comparing names.
-cleaned_movie_data = {}
-
-for title, details in movie_data.items():
-    cleaned_movie_data[clean_movie_name(title)] = details
-
-movie_data_changed = cleaned_movie_data != movie_data
-movie_data = cleaned_movie_data
-
-
-# ============================================================
-# FIND NEW MOVIES
-# ============================================================
-
-# Match movie names case-insensitively.
-existing_movies = {
-    title.lower()
-    for title in movie_data.keys()
-}
-
-new_movies = [
-    movie
-    for movie in movies
-    if movie.lower() not in existing_movies
-]
-
-
-print(f"Movies already in JSON: {len(movie_data)}")
-print(f"New movies to look up: {len(new_movies)}")
-
-
-if not new_movies:
-    print("No new movies found. Writing any cleaned JSON keys.")
-
-
-# ============================================================
-# WATCHMODE API FUNCTIONS
-# ============================================================
-
-def search_movie(movie_name):
-    """Search Watchmode for a movie and return the first result."""
-
-    params = {
-        "apiKey": API_KEY,
-        "search_field": "name",
-        "search_value": movie_name,
-        "types": "movie",
-    }
-
+def watchmode_get(endpoint, api_key, **params):
     response = requests.get(
-        SEARCH_URL,
+        f"{WATCHMODE_URL}/{endpoint}/",
         params=params,
-        timeout=30
+        headers={"X-API-Key": api_key},
+        timeout=30,
     )
-
     response.raise_for_status()
-
-    data = response.json()
-
-    results = data.get("title_results", [])
-
-    if not results:
-        return None
-
-    return results[0]
-
-
-def get_movie_details(title_id):
-    """Get detailed information about a Watchmode title."""
-
-    url = DETAIL_URL.format(title_id=title_id)
-
-    params = {
-        "apiKey": API_KEY,
-    }
-
-    response = requests.get(
-        url,
-        params=params,
-        timeout=30
-    )
-
-    response.raise_for_status()
-
     return response.json()
 
 
-def clean_image_url(url):
-    """Remove query parameters from image URLs."""
+def search_movie(movie_name, api_key):
+    year_match = YEAR_PATTERN.fullmatch(movie_name)
+    title, year = year_match.groups() if year_match else (movie_name, None)
+    results = watchmode_get(
+        "search",
+        api_key,
+        search_field="name",
+        search_value=title,
+        types="movie,tv_movie",
+    ).get("title_results", [])
+    if not year:
+        return next(iter(results), None)
 
-    if not url:
+    # A trailing number can also be part of the title, as in Blade Runner 2049.
+    return next(
+        (result for result in results if result.get("name", "").casefold() == movie_name.casefold()),
+        next((result for result in results if str(result.get("year")) == year), None),
+    )
+
+
+def get_studio_and_subjects(imdb_id):
+    """Use Wikidata's production companies and main subjects, keyed by IMDb ID."""
+    if not re.fullmatch(r"tt\d+", imdb_id or ""):
+        return None, []
+
+    query = f"""
+        SELECT DISTINCT ?kind ?label WHERE {{
+            ?film wdt:P345 "{imdb_id}" .
+            {{ ?film wdt:P272 ?item . BIND("studio" AS ?kind) }}
+            UNION
+            {{ ?film wdt:P921 ?item . BIND("subject" AS ?kind) }}
+            ?item rdfs:label ?label .
+            FILTER(LANG(?label) = "en")
+        }}
+        ORDER BY ?kind ?label
+    """
+    try:
+        response = requests.get(
+            WIKIDATA_URL,
+            params={"query": query, "format": "json"},
+            headers={"User-Agent": "RankingsMovieData/1.0 (https://github.com/mcv-s/rankings)"},
+            timeout=10,
+        )
+        response.raise_for_status()
+        rows = response.json()["results"]["bindings"]
+    except (requests.RequestException, KeyError) as error:
+        print(f"  WARNING: Wikidata lookup failed ({type(error).__name__}).")
+        return None, []
+
+    studios = []
+    subjects = []
+    for row in rows:
+        labels = studios if row["kind"]["value"] == "studio" else subjects
+        labels.append(row["label"]["value"])
+    return ", ".join(studios) or None, subjects
+
+
+def get_movie_metadata(movie_name, api_key):
+    result = search_movie(movie_name, api_key)
+    if not result or not result.get("id"):
         return None
 
-    return url.split("?")[0]
-
-
-# ============================================================
-# FETCH NEW MOVIE DATA
-# ============================================================
-
-for index, movie_name in enumerate(new_movies, start=1):
-
-    print(
-        f"[{index}/{len(new_movies)}] "
-        f"Looking up: {movie_name}"
+    details = watchmode_get(f"title/{result['id']}/details", api_key)
+    poster = details.get("posterLarge") or details.get("poster")
+    genres = details.get("genre_names") or []
+    rating = details.get("user_rating")
+    if isinstance(rating, bool) or not isinstance(rating, (int, float)) or not 0 <= rating <= 10:
+        rating = None
+    studio, subjects = get_studio_and_subjects(
+        details.get("imdb_id") or result.get("imdb_id")
     )
+
+    return {
+        "description": details.get("plot_overview"),
+        "poster": poster.split("?", 1)[0] if poster else None,
+        "release_date": details.get("release_date") or details.get("year"),
+        "genres": genres,
+        "rating": rating,
+        "rating_source": "Watchmode" if rating is not None else None,
+        "studio": studio,
+        "tags": list(dict.fromkeys(tag.lower() for tag in (subjects or genres))),
+    }
+
+
+def main():
+    api_key = os.environ.get("API_KEY")
+    if not api_key:
+        raise SystemExit("ERROR: API_KEY environment variable is not set.")
 
     try:
+        movies = MOVIES_FILE.read_text(encoding="utf-8").splitlines()
+        existing = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {}
+    except (OSError, ValueError) as error:
+        raise SystemExit(f"ERROR: Could not read movie files: {error}") from error
+    if not isinstance(existing, dict):
+        raise SystemExit("ERROR: movies_data.json must contain a JSON object.")
 
-        # ----------------------------------------------------
-        # SEARCH
-        # ----------------------------------------------------
-
-        search_result = search_movie(movie_name)
-
-        if not search_result:
-            print(f"  WARNING: Could not find '{movie_name}'")
+    movie_data = {clean_movie_name(title): details for title, details in existing.items()}
+    known_titles = {title.casefold() for title in movie_data}
+    for line in movies:
+        title = clean_movie_name(line)
+        if not title or title.casefold() in known_titles:
             continue
-
-        title_id = search_result.get("id")
-
-        if not title_id:
-            print(f"  WARNING: No title ID for '{movie_name}'")
+        print(f"Looking up: {title}")
+        try:
+            metadata = get_movie_metadata(title, api_key)
+        except requests.RequestException as error:
+            print(f"  ERROR: Watchmode request failed ({type(error).__name__}).")
             continue
-
-
-        # ----------------------------------------------------
-        # DETAILS
-        # ----------------------------------------------------
-
-        details = get_movie_details(title_id)
-
-
-        # ----------------------------------------------------
-        # EXTRACT DATA
-        # ----------------------------------------------------
-
-        description = details.get("plot_overview")
-
-        poster = clean_image_url(
-            details.get("posterLarge")
-            or details.get("poster")
-        )
-
-        release_date = (
-            details.get("release_date")
-            or details.get("year")
-        )
-
-        # Watchmode provides genre names as a list.
-        # Use an empty list if no genres are available.
-        genres = details.get("genre_names") or []
-
-
-        # ----------------------------------------------------
-        # SAVE MOVIE
-        # ----------------------------------------------------
-
-        movie_data[movie_name] = {
-            "description": description,
-            "poster": poster,
-            "release_date": release_date,
-            "genres": genres,
-        }
-
-
+        if metadata is None:
+            print(f"  WARNING: Could not find '{title}'")
+            continue
+        movie_data[title] = metadata
+        known_titles.add(title.casefold())
         print("  Added successfully.")
 
-
-    except requests.RequestException as error:
-
-        print(
-            f"  ERROR: API request failed for "
-            f"'{movie_name}': {error}"
-        )
-
-    except Exception as error:
-
-        print(
-            f"  ERROR processing "
-            f"'{movie_name}': {error}"
-        )
+    if movie_data != existing or not DATA_FILE.exists():
+        with DATA_FILE.open("w", encoding="utf-8", newline="\n") as file:
+            json.dump(movie_data, file, indent=2, ensure_ascii=False)
+            file.write("\n")
+    print(f"Total movies in JSON: {len(movie_data)}")
 
 
-# ============================================================
-# WRITE UPDATED JSON
-# ============================================================
-
-with DATA_FILE.open("w", encoding="utf-8") as file:
-
-    json.dump(
-        movie_data,
-        file,
-        indent=2,
-        ensure_ascii=False
-    )
-
-    file.write("\n")
-
-
-print()
-print("Done!")
-print(f"Total movies in JSON: {len(movie_data)}")
-print(f"Saved to: {DATA_FILE}")
-
+if __name__ == "__main__":
+    main()

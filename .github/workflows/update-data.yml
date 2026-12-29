@@ -4,6 +4,9 @@ name: Update Movie Data
   push:
     paths:
       - "movies_list.txt"
+      - "update_data.py"
+      - ".github/workflows/update-data.yml"
+  workflow_dispatch:
 
 jobs:
   update-movies:
@@ -24,7 +27,7 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Generate movie data
+      - name: Generate movie data and metadata
         env:
           API_KEY: ${{ secrets.API_KEY }}
         run: python update_data.py
