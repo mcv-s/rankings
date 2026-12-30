@@ -2045,12 +2045,16 @@
   },
   "Ocean's Eleven (2001)": {
     "description": "An experienced thief recruits a team of specialists to stage a coordinated heist at three Las Vegas casinos.",
+    "poster": "https://image.tmdb.org/t/p/w780/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
     "release_date": "2001-12-07",
     "genres": [
       "Crime",
       "Thriller"
     ],
+    "rating": 7.8,
+    "rating_source": "Watchmode",
     "content_rating": "PG-13",
+    "studio": null,
     "tags": [
       "heist",
       "las vegas"
@@ -2058,13 +2062,17 @@
   },
   "Avengers: Doomsday": {
     "description": "Heroes from different worlds confront a threat that puts their universes at risk.",
+    "poster": null,
     "release_date": "2026-12-18",
     "genres": [
       "Action",
       "Adventure",
       "Science Fiction"
     ],
+    "rating": 6.8,
+    "rating_source": "Watchmode",
     "content_rating": "PG-13",
+    "studio": null,
     "tags": [
       "superheroes",
       "multiverse"
@@ -2072,12 +2080,16 @@
   },
   "Ocean's Eleven (1960)": {
     "description": "A group of former soldiers reunites to plan a New Year's Eve casino robbery in Las Vegas.",
+    "poster": "https://image.tmdb.org/t/p/w780/A4R6u7SidBPVXMVzGSysCiRGTRz.jpg",
     "release_date": "1960-08-10",
     "genres": [
       "Crime",
       "Comedy"
     ],
+    "rating": 6.7,
+    "rating_source": "Watchmode",
     "content_rating": "Not Rated",
+    "studio": null,
     "tags": [
       "heist",
       "las vegas"
@@ -2085,24 +2097,32 @@
   },
   "Ocean's Twelve": {
     "description": "Danny Ocean and his team travel to Europe to pull off another series of elaborate heists after their old rival demands repayment.",
+    "poster": "https://image.tmdb.org/t/p/w780/pE5anFf7nf6ah7V3VRezQ1KSovi.jpg",
     "release_date": "2004-12-10",
     "genres": [
       "Crime",
       "Thriller"
     ],
+    "rating": 6.6,
+    "rating_source": "Watchmode",
     "content_rating": "PG-13",
+    "studio": null,
     "tags": [
       "heist"
     ]
   },
   "Ocean's Thirteen": {
     "description": "Danny Ocean's crew returns to Las Vegas to take revenge on a casino owner who betrayed one of their friends.",
+    "poster": "https://image.tmdb.org/t/p/w780/pBsZs4zYUiUTemqbikTZ76iQRaU.jpg",
     "release_date": "2007-06-08",
     "genres": [
       "Crime",
       "Thriller"
     ],
+    "rating": 7,
+    "rating_source": "Watchmode",
     "content_rating": "PG-13",
+    "studio": null,
     "tags": [
       "heist",
       "las vegas"
@@ -2110,25 +2130,33 @@
   },
   "Ocean's 8": {
     "description": "Debbie Ocean assembles a team to steal a valuable necklace during the Met Gala in New York.",
+    "poster": "https://image.tmdb.org/t/p/w780/MvYpKlpFukTivnlBhizGbkAe3v.jpg",
     "release_date": "2018-06-08",
     "genres": [
       "Crime",
       "Comedy"
     ],
+    "rating": 6.2,
+    "rating_source": "Watchmode",
     "content_rating": "PG-13",
+    "studio": null,
     "tags": [
       "heist"
     ]
   },
   "Tenet": {
     "description": "An intelligence agent investigates technology that can reverse the flow of time and becomes involved in a mission to stop a global catastrophe.",
+    "poster": "https://image.tmdb.org/t/p/w780/k68nPLbIST6NP96JmTxmZijEvCA.jpg",
     "release_date": "2020-09-03",
     "genres": [
       "Action",
       "Science Fiction",
       "Thriller"
     ],
+    "rating": 7.4,
+    "rating_source": "Watchmode",
     "content_rating": "PG-13",
+    "studio": null,
     "tags": [
       "espionage",
       "time inversion"
