@@ -101,6 +101,14 @@ def get_movie_metadata(movie_name, api_key):
         details.get("imdb_id") or result.get("imdb_id")
     )
 
+    content_rating = details.get("us_rating")
+    if isinstance(content_rating, str):
+        content_rating = content_rating.strip().upper() or None
+        if content_rating in {"NR", "UNRATED", "NOT RATED"}:
+            content_rating = "Not Rated"
+    else:
+        content_rating = None
+
     return {
         "description": details.get("plot_overview"),
         "poster": poster.split("?", 1)[0] if poster else None,
@@ -108,6 +116,7 @@ def get_movie_metadata(movie_name, api_key):
         "genres": genres,
         "rating": rating,
         "rating_source": "Watchmode" if rating is not None else None,
+        "content_rating": content_rating,
         "studio": studio,
         "tags": list(dict.fromkeys(tag.lower() for tag in (subjects or genres))),
     }
@@ -127,10 +136,15 @@ def main():
         raise SystemExit("ERROR: movies_data.json must contain a JSON object.")
 
     movie_data = {clean_movie_name(title): details for title, details in existing.items()}
-    known_titles = {title.casefold() for title in movie_data}
+    known_titles = {title.casefold(): title for title in movie_data}
     for line in movies:
         title = clean_movie_name(line)
-        if not title or title.casefold() in known_titles:
+        if not title:
+            continue
+        key = known_titles.get(title.casefold(), title)
+        current = movie_data.get(key, {})
+        # Complete new/partial records and backfill the content rating on older records.
+        if "poster" in current and "content_rating" in current:
             continue
         print(f"Looking up: {title}")
         try:
@@ -141,8 +155,9 @@ def main():
         if metadata is None:
             print(f"  WARNING: Could not find '{title}'")
             continue
-        movie_data[title] = metadata
-        known_titles.add(title.casefold())
+        # Preserve curated metadata and ratings while filling missing fields.
+        movie_data[key] = {**metadata, **current}
+        known_titles[title.casefold()] = key
         print("  Added successfully.")
 
     if movie_data != existing or not DATA_FILE.exists():

@@ -14,7 +14,8 @@
     "tags": [
       "dreams",
       "heist"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Interstellar": {
     "description": "As Earth becomes increasingly difficult to inhabit, a former pilot joins a team of explorers searching for a new home for humanity. Their mission takes them through a newly discovered wormhole and across vast distances, while the journey tests their courage, relationships, and understanding of time.",
@@ -31,7 +32,8 @@
     "tags": [
       "space exploration",
       "relativity"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Dune": {
     "description": "A gifted young heir and his family are sent to Arrakis, a dangerous desert world that holds the empire’s most valuable resource. As rival forces compete for control, he must confront growing danger, political intrigue, and visions of a destiny he does not yet understand.",
@@ -41,13 +43,14 @@
       "Adventure",
       "Science Fiction"
     ],
-    "rating": 8.0,
+    "rating": 8,
     "rating_source": "IMDb",
     "studio": "Legendary Pictures",
     "tags": [
       "desert planet",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Arrival": {
     "description": "After alien crafts appear around the world, a skilled linguist joins a military-led effort to communicate with their mysterious occupants. As international tensions rise, she must work carefully to understand their language and intentions before fear turns the encounter into a global crisis.",
@@ -64,7 +67,8 @@
     "tags": [
       "first contact",
       "linguistics"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Tron Legacy": {
     "description": "A daring young heir investigates his father’s disappearance and is drawn into a sleek digital world. With help from a mysterious program, he must navigate dangerous challenges and confront a powerful ruler determined to break into the real world.",
@@ -81,7 +85,8 @@
     "tags": [
       "virtual worlds",
       "cyberpunk"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Tron Ares": {
     "description": "A highly advanced program is sent from a digital world into modern reality on a dangerous mission. As this first encounter between humanity and artificial beings unfolds, corporate interests and questions about artificial intelligence raise the stakes.",
@@ -98,7 +103,8 @@
     "tags": [
       "artificial intelligence",
       "virtual worlds"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Wall-E": {
     "description": "On a deserted Earth buried in waste, a lonely cleanup robot discovers a new purpose after meeting an advanced probe sent to search for signs of life. Their connection leads them from the planet to a spacebound human community and an unexpected adventure tied to humanity’s future.",
@@ -115,7 +121,8 @@
     "tags": [
       "robots",
       "environment"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Top Gun Maverick": {
     "description": "After decades as a celebrated Navy pilot, a veteran instructor is called back to train a new group of elite aviators for an exceptionally dangerous mission. As the team prepares, he must confront his past while earning the trust of pilots whose lives depend on his guidance.",
@@ -131,7 +138,8 @@
     "tags": [
       "aviation",
       "navy"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Top Gun": {
     "description": "A talented fighter pilot and his trusted co-pilot earn places at an elite training school, where intense competition, friendship, romance, and personal struggles test their ambitions. As pressure mounts, the pilot must confront painful consequences and decide whether he can regain his confidence and continue pursuing excellence.",
@@ -142,13 +150,14 @@
       "Drama",
       "Romance"
     ],
-    "rating": 7.0,
+    "rating": 7,
     "rating_source": "IMDb",
     "studio": "Paramount Pictures",
     "tags": [
       "aviation",
       "navy"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Ratatouille": {
     "description": "A talented rat dreams of becoming a chef and finds himself beneath a famous Paris restaurant. There, he forms an unlikely partnership with a young kitchen worker, secretly guiding his cooking while facing suspicion from the restaurant’s staff and resistance from his own colony.",
@@ -165,7 +174,8 @@
     "tags": [
       "cooking",
       "paris"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Up": {
     "description": "A widowed older man fulfills a lifelong dream by lifting his home with balloons and traveling toward a distant South American destination. A young wilderness scout accidentally joins him, and together they encounter unusual wildlife, talking dogs, and unexpected challenges along the way.",
@@ -182,7 +192,8 @@
     "tags": [
       "unlikely friendship",
       "balloons"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Wargames": {
     "description": "A teenage computer enthusiast accidentally accesses a military war system while searching for unreleased games. When the system treats his playful simulation as a real threat, he and a friend must convince skeptical officials and find a way to prevent a global nuclear crisis.",
@@ -199,7 +210,8 @@
     "tags": [
       "cold war",
       "computers"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "The Men in Black": {
     "description": "Psychiatrist, Conrad O'Brien (played by Doug Wertz), faces his own struggles. Recently divorced and the feeling of losing balance and trust of his own patients, he starts to self medicate to overcome. But then he believes he saw something that changes to course of everything. Is it real or is his life too overwhelming?",
@@ -215,7 +227,8 @@
     "tags": [
       "paranoia",
       "conspiracy"
-    ]
+    ],
+    "content_rating": null
   },
   "Back to the Future": {
     "description": "An eighties teenager is accidentally sent back to 1955, where he disrupts his parents’ first meeting and risks changing his own future. With help from an eccentric inventor, he must restore the timeline, bring his parents together, and find a way home.",
@@ -232,7 +245,8 @@
     "tags": [
       "time travel",
       "1980s"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Toy Story 2": {
     "description": "When a beloved cowboy toy is taken by a collector, his friends launch a daring rescue mission. Meanwhile, he meets new toys who challenge his ideas about friendship, purpose, and what it means to be loved as children grow up.",
@@ -250,7 +264,8 @@
     "tags": [
       "living toys",
       "friendship"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Armageddon": {
     "description": "When a massive asteroid threatens Earth, NASA turns to a veteran driller and his unconventional crew for an unprecedented space mission. They must learn to work as astronauts, reach the asteroid, and place a nuclear device inside it before time runs out, while personal tensions add emotional stakes.",
@@ -267,7 +282,8 @@
     "tags": [
       "asteroid",
       "disaster"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Finch": {
     "description": "On a devastated Earth, a solitary survivor struggles to protect his beloved dog while his health declines. He builds a robot to care for the animal, then sets out with them across a dangerous landscape, where their journey explores companionship, trust, love, and what it means to be human.",
@@ -284,7 +300,8 @@
     "tags": [
       "robots",
       "post-apocalypse"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "2001: A Space Odyssey": {
     "description": "A mysterious object discovered beneath the Moon’s surface leads humanity toward a mission to uncover its origins. Far from Earth, astronauts travel aboard a spacecraft guided by an advanced computer, as questions about intelligence, technology, and human progress grow increasingly unsettling.",
@@ -300,7 +317,8 @@
     "tags": [
       "artificial intelligence",
       "space exploration"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Santa Clause 2": {
     "description": "A longtime Christmas gift-giver discovers that a hidden contract requirement could end his magical career unless he finds a wife before Christmas. While he returns to the human world to reconnect with his troubled teenage son and meet a potential partner, an artificial replacement causes chaos at the North Pole.",
@@ -317,7 +335,8 @@
     "tags": [
       "christmas",
       "santa claus"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Santa Clause": {
     "description": "On Christmas Eve, a divorced dad and his son encounter Santa Claus after he’s fallen from their roof. As the magical sleigh and North Pole draw them in, the dad learns he’s now responsible for delivering presents and must earn belief from a skeptical world.",
@@ -334,7 +353,8 @@
     "tags": [
       "christmas",
       "santa claus"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "The Santa Clause 3": {
     "description": "A busy holiday figure faces trouble when a jealous rival schemes to take over the North Pole and transform Christmas. As family pressures mount and the toy factory is threatened, he is tempted to give up his magical role and must fight to restore the holiday spirit.",
@@ -351,7 +371,8 @@
     "tags": [
       "christmas",
       "santa claus"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Toy Story": {
     "description": "A beloved cowboy toy faces an unexpected challenge when a flashy space-themed newcomer becomes the favorite in a child’s room. After rivalry separates them from their owner, the two must work together through a lively adventure, learning about friendship, loyalty, and accepting change.",
@@ -369,7 +390,8 @@
     "tags": [
       "living toys",
       "friendship"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Chronicles of Narnia": {
     "description": "Four siblings discover a magical wardrobe leading to Narnia, a once-peaceful kingdom trapped in eternal winter. With help from a wise lion and a host of fantastical creatures, they become caught in a struggle against the ruthless ruler responsible for the land’s icy oppression.",
@@ -386,7 +408,8 @@
     "tags": [
       "portal fantasy",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Swiss Family Robinson": {
     "description": "After a shipwreck, a family is stranded on a tropical island filled with wildlife. They build a new home and adapt to island life, but their peaceful existence is threatened when pirates arrive, forcing them to rely on ingenuity, courage, and teamwork.",
@@ -402,7 +425,8 @@
     "tags": [
       "shipwreck",
       "survival"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Finding Nemo": {
     "description": "A curious young fish is taken from his ocean home to an aquarium, prompting his anxious father to cross the sea in search of him. Along the way, the father teams up with a friendly, forgetful fish and faces sharks, jellyfish, turtles, seabirds, and other unexpected challenges.",
@@ -419,7 +443,8 @@
     "tags": [
       "ocean",
       "parenthood"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Finding Dory": {
     "description": "When fragments of childhood memories begin returning, a forgetful fish sets out to find her parents, with help from her loyal friends. The journey leads through a marine life center filled with new companions, difficult obstacles, and reminders that determination and support can make a difference.",
@@ -437,7 +462,8 @@
     "tags": [
       "ocean",
       "memory"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Escape to Witch Mountain": {
     "description": "Two orphaned siblings with extraordinary powers are targeted by a wealthy man who wants to exploit their abilities. After escaping his control, they take refuge with a lonely widower and travel toward a mysterious mountain they believe may reveal where they truly belong.",
@@ -455,7 +481,8 @@
     "tags": [
       "aliens",
       "psychic powers"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Parent Trap": {
     "description": "Separated after their parents’ divorce, identical twin girls unexpectedly meet at summer camp and discover they are sisters. They secretly switch places to spend time with the parent they have never known and try to bring their divided family back together.",
@@ -472,7 +499,8 @@
     "tags": [
       "twins",
       "mischief"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "20,000 Leagues Under the Sea": {
     "description": "A ship investigating mysterious sinkings encounters an advanced submarine and its isolated commander. A professor, his assistant, and a harpooner are taken aboard, where they explore an extraordinary underwater world while struggling with captivity, danger, and the commander’s determined opposition to civilization and warfare.",
@@ -489,7 +517,8 @@
     "tags": [
       "submarine",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Absent-Minded Professor": {
     "description": "An absent-minded professor accidentally invents Flubber, a remarkable rubbery substance that gains energy when it bounces. He uses it to create astonishing jumps and make a Model-T fly, but a greedy businessman seeks to control the discovery for personal gain, putting the professor’s work and relationships under pressure.",
@@ -506,7 +535,8 @@
     "tags": [
       "inventions",
       "school"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Cars 2": {
     "description": "A champion race car travels overseas with his best friend for the World Grand Prix. When the friend becomes entangled in an international espionage adventure, their trip turns into a fast-paced mix of racing, gadgets, danger, and unexpected teamwork.",
@@ -524,7 +554,8 @@
     "tags": [
       "racing",
       "spies"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Monsters, Inc.": {
     "description": "In a monster city powered by children's screams, a top scarer and his wisecracking partner face chaos when a little girl enters their world. As they try to keep her hidden and return her home, their assumptions about children—and their own workplace—are challenged.",
@@ -542,7 +573,8 @@
     "tags": [
       "monsters",
       "friendship"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Mary Poppins": {
     "description": "In Edwardian London, a magical nanny arrives to care for two children whose busy parents have little time for them. Through playful adventures, music, and imagination, she helps the family rediscover the importance of connection, kindness, and enjoying childhood.",
@@ -560,7 +592,8 @@
     "tags": [
       "magic",
       "nanny"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Love Bug": {
     "description": "A struggling race car driver discovers a battered little car with a mind of its own and teams up with a mechanic and a dealership assistant. As the car brings new success on the track, a dishonest rival tries to reclaim it, leading to comic rivalries, racing antics, and unexpected friendship.",
@@ -576,7 +609,8 @@
     "tags": [
       "racing",
       "herbie"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Aladdin": {
     "description": "A kindhearted street urchin discovers a magical lamp containing a wisecracking genie, setting him on an adventure filled with wishes, romance, music, and danger. Meanwhile, a power-hungry royal adviser seeks the lamp’s magic for his own ambitions.",
@@ -594,7 +628,8 @@
     "tags": [
       "genie",
       "live-action remake"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "ARGYLE": {
     "description": "When aspiring filmmaker Charlie receives a one-time offer from a controversial, once-prominent documentary filmmaker, he reluctantly agrees to return to the small town where he was raised to investigate the origins of a notorious serial killer who also grew up there. Once home, he must contend with agitated townsfolk, pressure from his crew, and the awkwardness of reconnecting with the townies who never left.",
@@ -610,7 +645,8 @@
     "tags": [
       "filmmaking",
       "small town"
-    ]
+    ],
+    "content_rating": null
   },
   "The Lion King": {
     "description": "A young lion grows up admiring his father and embracing his future as ruler, while his uncle secretly schemes for power. After betrayal and tragedy force him into exile, the lion finds guidance from unexpected friends and must learn to face his past and reclaim his place.",
@@ -628,7 +664,8 @@
     "tags": [
       "lions",
       "remake"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Pollyanna": {
     "description": "An optimistic orphan arrives in a gloomy New England town to live with her wealthy aunt. Through her cheerful outlook and curiosity, she challenges the adults around her and gradually brings warmth, connection, and renewed hope to the community.",
@@ -644,7 +681,8 @@
     "tags": [
       "small town",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Alice in Wonderland": {
     "description": "A 19-year-old woman follows a white rabbit and returns to a strange fantasy world from her childhood. As the land struggles under a cruel ruler, she joins its unusual inhabitants on a dangerous quest while confronting expectations about her future and discovering her own sense of purpose.",
@@ -661,7 +699,8 @@
     "tags": [
       "wonderland",
       "portal fantasy"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "The Great Mouse Detective": {
     "description": "When a London toymaker is kidnapped, his young daughter seeks help from a brilliant mouse detective and his dependable companion. Their investigation leads through Victorian London's hidden corners as they follow clues, confront a dangerous criminal mastermind, and race to stop an ambitious scheme.",
@@ -679,7 +718,8 @@
     "tags": [
       "detectives",
       "victorian london"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Secret Garden": {
     "description": "After losing her parents in India, a young British girl is sent to live with her distant uncle in a gloomy English castle. Exploring the estate, she discovers a locked, forgotten garden and begins restoring it with help from a servant’s boy, uncovering long-buried secrets along the way.",
@@ -695,7 +735,8 @@
     "tags": [
       "gardening",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "G"
   },
   "A Bug’s Life": {
     "description": "An inventive ant accidentally disrupts his colony’s food offering to a group of demanding grasshoppers. Hoping to protect everyone and make amends, he sets out to recruit supposed warrior bugs, bringing an unexpected group of performers back to help defend the colony.",
@@ -713,7 +754,8 @@
     "tags": [
       "insects",
       "underdogs"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Tarzan": {
     "description": "An orphaned human boy is raised by a family of apes in the jungle, believing he belongs among them. When an expedition introduces him to people like himself, he must confront his identity and decide where he truly belongs while navigating friendship, romance, and danger.",
@@ -731,7 +773,8 @@
     "tags": [
       "jungle",
       "found family"
-    ]
+    ],
+    "content_rating": "G"
   },
   "National Treasure": {
     "description": "A modern treasure hunter and his team pursue a legendary fortune hidden during the Revolutionary War. Their search leads to secret clues connected to historic American documents, while they race against a ruthless rival determined to claim the treasure first.",
@@ -748,7 +791,8 @@
     "tags": [
       "treasure hunt",
       "american history"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Frozen": {
     "description": "A young princess sets out to end an eternal winter that has overtaken her kingdom. Joined by an ice seller, a reindeer, and a cheerful snowman, she faces a dangerous journey while discovering the meaning of family, friendship, courage, and true love.",
@@ -767,7 +811,8 @@
     "tags": [
       "sisters",
       "ice magic"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "The Little Mermaid": {
     "description": "A curious young mermaid dreams of exploring the human world and falls for a prince after rescuing him from danger. Defying her father’s rules, she makes a risky bargain with a sea witch for the chance to live on land, putting her future and family in jeopardy.",
@@ -785,7 +830,8 @@
     "tags": [
       "mermaids",
       "live-action remake"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Annie": {
     "description": "A spirited orphan living under harsh conditions gets the chance to stay in a wealthy businessman’s mansion. As she adjusts to her new surroundings and hopes to find her parents, a promised reward attracts people willing to deceive the family.",
@@ -803,7 +849,8 @@
     "tags": [
       "orphans",
       "broadway adaptation"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Cars 3": {
     "description": "A legendary racer struggles to keep up with a new generation of faster competitors and faces an uncertain future in the sport he loves. With help from an ambitious young technician and guidance inspired by an old mentor, he trains for one more chance to prove himself.",
@@ -820,7 +867,8 @@
     "tags": [
       "racing",
       "mentorship"
-    ]
+    ],
+    "content_rating": "G"
   },
   "An American Tail": {
     "description": "A young mouse travels with his family from Russia to America, hoping for a safer life. Separated during the journey, he arrives alone in New York and must navigate unfamiliar streets, dangerous cats, loneliness, and the determination to find his way home.",
@@ -838,7 +886,8 @@
     "tags": [
       "immigration",
       "found family"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Toy Story 3": {
     "description": "As their longtime owner prepares to leave for college, a beloved group of toys faces an uncertain future after being mistakenly sent to a daycare center. What first seems like a fresh start becomes a dangerous situation, forcing them to work together on an escape and confront the challenge of moving on.",
@@ -856,7 +905,8 @@
     "tags": [
       "living toys",
       "growing up"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Mulan": {
     "description": "When a decree calls one man from every family to serve in the army, a spirited young woman disguises herself as a man and takes her ailing father’s place. Tested by military training, family expectations, and invading forces, she must draw on her courage and hidden strength to protect those she loves.",
@@ -873,7 +923,8 @@
     "tags": [
       "imperial china",
       "live-action remake"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Pocahontas": {
     "description": "A young woman, daughter of a tribal chief, falls in love with an English soldier as colonists arrive in Virginia. With tensions rising between the newcomers and her people, she seeks understanding and peace while confronting conflicting loyalties.",
@@ -892,7 +943,8 @@
     "tags": [
       "colony",
       "cultural encounter"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Jungle Book": {
     "description": "A boy raised by wolves must leave the jungle when a dangerous tiger threatens his safety. Guided by a watchful panther and a carefree bear, he travels through a perilous wilderness while searching for where he truly belongs.",
@@ -909,7 +961,8 @@
     "tags": [
       "jungle",
       "live-action remake"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Inside Out": {
     "description": "When an 11-year-old moves to a new city, five personified emotions try to guide her through the upheaval. After Joy and Sadness become separated from the control center, they travel through the mind’s strange, colorful landscapes to return and help restore balance.",
@@ -927,7 +980,8 @@
     "tags": [
       "emotions",
       "growing up"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Beauty and the Beast": {
     "description": "A young woman takes her father’s place as a prisoner in an enchanted castle ruled by a cursed prince. As she gets to know him and the castle’s magical inhabitants, an unlikely connection begins to grow while danger threatens their chance at freedom.",
@@ -945,7 +999,8 @@
     "tags": [
       "enchanted castle",
       "live-action remake"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Cinderella": {
     "description": "After losing her father, a kind young woman is forced to serve her cruel stepmother and stepsisters. Her life begins to change when she meets a charming stranger and receives unexpected help that gives her a chance to attend a royal ball.",
@@ -962,7 +1017,8 @@
     "tags": [
       "fairy tale",
       "live-action remake"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Lady and the Tramp": {
     "description": "A pampered dog loses her comfortable place at home after a baby arrives and ends up on the streets. A streetwise stray rescues her from danger and introduces her to a freer way of life, bringing two very different dogs together on an unexpected adventure.",
@@ -979,7 +1035,8 @@
     "tags": [
       "dogs",
       "live-action remake"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "One Hundred and One Dalmatians": {
     "description": "When a litter of Dalmatian puppies is abducted by a wealthy woman seeking a fur coat, their devoted parents set out to rescue them. With help from a far-reaching network of dogs, the family faces a dangerous escape through the city and snowy countryside.",
@@ -997,7 +1054,8 @@
     "tags": [
       "dogs",
       "rescue"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Aristocats": {
     "description": "When a wealthy Parisian woman leaves her fortune to her beloved cats, her greedy butler plots to remove them from the inheritance. Stranded in the countryside, a mother cat and her kittens meet a streetwise alley cat who helps them find their way home.",
@@ -1016,7 +1074,8 @@
     "tags": [
       "cats",
       "paris"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Emperor’s New Groove": {
     "description": "A self-absorbed emperor is accidentally transformed into a llama and must depend on a humble villager to survive the jungle. Together, they face comic obstacles as the emperor tries to return home and reclaim his throne.",
@@ -1035,7 +1094,8 @@
     "tags": [
       "transformation",
       "llamas"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Chicken Little": {
     "description": "After being ridiculed for warning that the sky is falling, a young chicken tries to rebuild his reputation with help from a small group of outcast friends. When strange events threaten their town, they work together to uncover the truth and protect their community.",
@@ -1054,7 +1114,8 @@
     "tags": [
       "aliens",
       "underdogs"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Meet the Robinsons": {
     "description": "A brilliant young inventor living in an orphanage builds a machine to help find his mother. At a science fair, he meets a mysterious boy from the future and is swept into an eccentric family’s strange, colorful world.",
@@ -1072,7 +1133,8 @@
     "tags": [
       "time travel",
       "inventions"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Peter Pan": {
     "description": "In early 20th-century London, a young girl and her brothers are swept away from their nursery by a boy who refuses to grow up. Together, they journey to Neverland, a magical realm of fairies, pirates, jungles, and thrilling adventures that challenge their ideas about childhood and growing older.",
@@ -1089,7 +1151,8 @@
     "tags": [
       "neverland",
       "pirates"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Peter Pan: 1953": {
     "description": "Wendy and her brothers are whisked away to the magical world of Neverland with the hero of their stories, Peter Pan.",
@@ -1107,7 +1170,8 @@
     "tags": [
       "neverland",
       "pirates"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Sleeping Beauty": {
     "description": "A princess cursed in infancy is hidden away under the care of three good fairies. As her sixteenth birthday approaches, the evil fairy who cast the curse searches for her, threatening to make the prophecy come true.",
@@ -1125,7 +1189,8 @@
     "tags": [
       "fairy tale",
       "maleficent"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Princess and the Frog": {
     "description": "A hardworking waitress dreams of opening her own restaurant, but her plans change after she encounters a frog claiming to be a prince. A kiss transforms them both, sending the unlikely pair on a lively journey through New Orleans and the bayou to find a way back.",
@@ -1144,7 +1209,8 @@
     "tags": [
       "new orleans",
       "transformation"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Bambi": {
     "description": "A young deer grows up in the forest, discovering friendship, seasonal changes, love, and the challenges of life in the wild. Told through gentle, episodic moments, the story follows his journey from childhood toward adulthood amid both beauty and danger.",
@@ -1161,7 +1227,8 @@
     "tags": [
       "forest",
       "growing up"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Dumbo": {
     "description": "A young elephant with oversized ears discovers he can fly, transforming a struggling traveling circus into a sensation. As the circus pursues a glittering new opportunity, a family and their friends uncover troubling truths behind the spectacle and fight to protect the animals they love.",
@@ -1178,7 +1245,8 @@
     "tags": [
       "circus",
       "live-action remake"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "The Lost Bus": {
     "description": "When a fast-moving wildfire traps a teacher and her students, a reluctant school bus driver volunteers to bring them to safety. As smoke, flames, blocked roads, and widespread chaos close in, the group must rely on courage and cooperation during a desperate journey through the disaster.",
@@ -1194,7 +1262,8 @@
     "tags": [
       "wildfire",
       "based on a true story"
-    ]
+    ],
+    "content_rating": "R"
   },
   "Wall E": {
     "description": "On a deserted Earth buried in waste, a lonely cleanup robot discovers a new purpose after meeting an advanced probe sent to search for signs of life. Their connection leads them from the planet to a spacebound human community and an unexpected adventure tied to humanity’s future.",
@@ -1211,7 +1280,8 @@
     "tags": [
       "robots",
       "environment"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Men in Black": {
     "description": "After encountering an alien during a police chase, a New York City cop is recruited into a secret agency that monitors extraterrestrial activity on Earth. Paired with a veteran agent, he must help stop an intergalactic threat while learning to navigate a hidden world of aliens, unusual technology, and erased memories.",
@@ -1229,7 +1299,8 @@
     "tags": [
       "aliens",
       "secret agents"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Tron": {
     "description": "A brilliant video game creator is pulled into a digital world after hacking his former employer’s mainframe. Forced to compete in dangerous games, he joins a security program and other allies in a fight against a powerful controlling force.",
@@ -1246,7 +1317,8 @@
     "tags": [
       "virtual worlds",
       "arcades"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Cars": {
     "description": "A hotshot rookie race car is unexpectedly detoured into a sleepy Route 66 town while heading to a major championship. As he gets to know the town’s colorful residents, he begins to discover that friendship, teamwork, and the journey itself may matter more than winning.",
@@ -1264,7 +1336,8 @@
     "tags": [
       "racing",
       "small town"
-    ]
+    ],
+    "content_rating": "G"
   },
   "ARGYLLE": {
     "description": "A reclusive author of espionage novels finds her fictional plots echoing the covert actions of a real spy organization. With her cat and a spy at her side, she is pulled into a globe-spanning chase where the boundary between imagination and reality begins to blur.",
@@ -1281,7 +1354,8 @@
     "tags": [
       "spies",
       "metafiction"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Planes": {
     "description": "A crop-dusting plane dreams of entering a famous international air race, despite being afraid of heights. With guidance from a retired pilot and encouragement from loyal friends, the determined underdog prepares to challenge experienced competitors and pursue an unlikely dream.",
@@ -1299,7 +1373,8 @@
     "tags": [
       "aviation",
       "racing"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Mission Impossible": {
     "description": "After a disastrous espionage mission leaves him suspected of betrayal, a skilled agent must uncover the real mole within the intelligence service. Working with a small group of disavowed allies, he pursues a sensitive list and navigates elaborate heists, shifting loyalties, and dangerous international pursuits to clear his name.",
@@ -1316,7 +1391,8 @@
     "tags": [
       "spies",
       "heist"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "The Family Plan": {
     "description": "A devoted suburban father with a hidden past as an assassin is forced to flee when old enemies track him down. He takes his unsuspecting wife and children on an unexpected road trip, trying to protect them while keeping his former life secret.",
@@ -1333,7 +1409,8 @@
     "tags": [
       "secret past",
       "road trip"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Jurassic Park": {
     "description": "A wealthy entrepreneur invites experts and his grandchildren to preview a remote dinosaur theme park created through prehistoric DNA. When the park’s security systems fail, the visitors must face escaped dinosaurs while trying to survive the island’s increasingly dangerous attractions.",
@@ -1349,7 +1426,8 @@
     "tags": [
       "dinosaurs",
       "theme park"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Crocodile Dundee": {
     "description": "A New York reporter brings a rugged crocodile hunter from the Australian wilderness to Manhattan, creating a lively clash of cultures. As he encounters unfamiliar city customs, his practical instincts, easygoing confidence, and unconventional manners turn everyday situations into good-natured comedy and unexpected adventure.",
@@ -1365,7 +1443,8 @@
     "tags": [
       "outback",
       "fish out of water"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "The Family Plan 2": {
     "description": "A former assassin plans a Christmas trip to London so his family can spend time together, but his daughter has other plans. When an unexpected enemy threatens them, the family is pulled into a dangerous adventure involving chases, close calls, and long-buried trouble.",
@@ -1381,7 +1460,8 @@
     "tags": [
       "christmas",
       "secret past"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "The Hunt for Red October": {
     "description": "A technologically advanced Soviet submarine heads toward the U.S. coast, prompting officials to fear an attack. A CIA analyst suspects its commander may instead be seeking to defect, but he has only hours to persuade skeptical superiors while Soviet forces close in.",
@@ -1397,7 +1477,8 @@
     "tags": [
       "submarine",
       "cold war"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "The Game Plan": {
     "description": "A wealthy, carefree football star focused on winning a championship is stunned when a young daughter he never knew about enters his life. As he adjusts to parenting, he must balance his demanding career with his child’s needs and discover what matters beyond fame and success.",
@@ -1413,7 +1494,8 @@
     "tags": [
       "american football",
       "parenthood"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Gravity": {
     "description": "An engineer on her first space mission and a veteran astronaut must fight to survive after a debris strike leaves them stranded during a spacewalk. With limited options and danger closing in, they race to find a way back to Earth.",
@@ -1430,7 +1512,8 @@
     "tags": [
       "space exploration",
       "survival"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Psych: The Movie": {
     "description": "During the holidays, a mystery assailant targets a member of the team, bringing the friends back together in San Francisco. The group launches a lively investigation filled with playful banter, unexpected complications, familiar faces, and a determined pursuit of justice—with plenty of time for food along the way.",
@@ -1448,7 +1531,8 @@
     "tags": [
       "detectives",
       "reunion"
-    ]
+    ],
+    "content_rating": "TV-PG"
   },
   "Superman": {
     "description": "A journalist in Metropolis struggles to balance his human upbringing with his Kryptonian heritage while confronting the challenges of being a hopeful hero in a cynical, politically complicated world. Along the way, he must navigate personal relationships, public distrust, and threats that test his ideals.",
@@ -1459,13 +1543,14 @@
       "Adventure",
       "Action"
     ],
-    "rating": 7.0,
+    "rating": 7,
     "rating_source": "IMDb",
     "studio": "DC Studios",
     "tags": [
       "superheroes",
       "dc comics"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "The Martian": {
     "description": "After a storm forces a Mars mission to evacuate, an astronaut is presumed dead and left behind. Alone with limited supplies, he must use his ingenuity, humor, and scientific knowledge to survive on the hostile planet while people on Earth work to find a way to bring him home.",
@@ -1476,13 +1561,14 @@
       "Drama",
       "Adventure"
     ],
-    "rating": 8.0,
+    "rating": 8,
     "rating_source": "IMDb",
     "studio": "20th Century Fox",
     "tags": [
       "mars",
       "survival"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Dune: Part Two": {
     "description": "A young nobleman joins forces with desert-dwelling rebels on a journey of revenge against those who destroyed his family. As he grows closer to a fierce warrior and embraces a possible leadership role, he must weigh personal love against the future of an entire universe.",
@@ -1498,7 +1584,8 @@
     "tags": [
       "desert planet",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "F1": {
     "description": "A retired racing veteran is drawn back into Formula 1 to help a struggling team and mentor its talented young driver. As their different styles collide, they must find a way to work together while pursuing a long-shot chance at success.",
@@ -1514,7 +1601,8 @@
     "tags": [
       "formula one",
       "motorsport"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Elf": {
     "description": "Raised at the North Pole after an unexpected journey in Santa’s sack, a grown man who believes he is an elf travels to Manhattan to find his biological father. Out of place in the modern world, he brings unfiltered holiday cheer while trying to connect with his family.",
@@ -1531,7 +1619,8 @@
     "tags": [
       "christmas",
       "fish out of water"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "iRobot": {
     "description": "In 2035, robots are a normal part of everyday life, guided by strict safety rules. A detective who distrusts them investigates a suspected suicide and begins uncovering evidence that could point to a dangerous threat involving humanity’s dependence on technology.",
@@ -1547,7 +1636,8 @@
     "tags": [
       "robots",
       "artificial intelligence"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Groundhog Day": {
     "description": "A cynical TV weatherman travels with his idealistic producer and sardonic cameraman to cover a quirky winter festival in a small Pennsylvania town. After a snow-related setback, he discovers that he is reliving the same day repeatedly, forcing him to confront his attitude, choices, and relationships.",
@@ -1558,13 +1648,14 @@
       "Fantasy",
       "Comedy"
     ],
-    "rating": 8.0,
+    "rating": 8,
     "rating_source": "IMDb",
     "studio": "Columbia Pictures",
     "tags": [
       "time loop",
       "small town"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Planes: Fire and Rescue": {
     "description": "After an engine problem threatens a famous air racer’s future, he turns to aerial firefighting. Training with a veteran helicopter and a courageous rescue team, he faces a massive wildfire while learning about teamwork, responsibility, and what it means to become a hero.",
@@ -1582,7 +1673,8 @@
     "tags": [
       "aviation",
       "wildfire"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Raiders of the Lost Ark": {
     "description": "A globe-trotting archaeology professor is recruited to find the legendary Ark of the Covenant before the Nazi regime can claim it. His mission leads through ancient sites, dangerous rivals, perilous escapes, and a reluctant partnership with a headstrong former ally.",
@@ -1598,7 +1690,8 @@
     "tags": [
       "archaeology",
       "treasure hunt"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Dune: Part Three": {
     "description": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
@@ -1614,7 +1707,8 @@
     "tags": [
       "desert planet",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Christmas with the Kranks": {
     "description": "After their daughter moves away, an empty-nest couple plans to skip Christmas and take a cruise, upsetting their neighbors. When a last-minute change brings the prospect of a family visit, they have little time to pull together a holiday celebration.",
@@ -1630,7 +1724,8 @@
     "tags": [
       "christmas",
       "suburbia"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Tomorrowland": {
     "description": "A bright, science-curious teenager and a once-promising inventor who has grown disillusioned join forces on a perilous mission. Their search leads toward a mysterious place tied to their shared memories, where they hope to uncover its secrets and find a more hopeful path forward.",
@@ -1648,7 +1743,8 @@
     "tags": [
       "inventions",
       "futurism"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Noelle": {
     "description": "When her brother gets cold feet about taking over as Santa, Noelle sets out to find him and bring him back. Her mission takes her away from the North Pole and into the wider world.",
@@ -1665,7 +1761,8 @@
     "tags": [
       "christmas",
       "santa claus"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Miracle on 34th Street": {
     "description": "After a parade performance, a kindly older man is hired to play Santa Claus at a department store. His convincing portrayal leads people to wonder whether he is truly Santa or simply believes he is, while a practical mother and others question his sanity.",
@@ -1682,7 +1779,8 @@
     "tags": [
       "christmas",
       "santa claus"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Hunger Games": {
     "description": "In a dystopian society, the Capitol forces each district to send two young tributes into a televised fight to the death. A girl volunteers to take her sister’s place, beginning a struggle for survival and defiance.",
@@ -1700,7 +1798,8 @@
     "tags": [
       "dystopia",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Captain America: The First Avenger": {
     "description": "During World War II, a frail young man is transformed into a super-soldier and joins the war effort. He must confront a ruthless enemy leader whose organization plans to use a mysterious device to pursue world domination.",
@@ -1717,7 +1816,8 @@
     "tags": [
       "superheroes",
       "world war ii"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Project Hail Mary": {
     "description": "A science teacher wakes aboard a spaceship light-years from home with no memory of who he is or how he got there. As he pieces together his mission, he must use science and ingenuity to investigate a mysterious substance threatening the sun and life on Earth.",
@@ -1734,7 +1834,8 @@
     "tags": [
       "space exploration",
       "based on a novel"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Pixels": {
     "description": "A group of video game experts is recruited by the military to fight 1980s-era video game characters attacking New York.",
@@ -1751,7 +1852,8 @@
     "tags": [
       "arcades",
       "alien invasion"
-    ]
+    ],
+    "content_rating": "PG-13"
   },
   "Santa Claus: The Movie": {
     "description": "A village toymaker fulfills his destiny after meeting an expert elf at the North Pole and becomes Santa Claus. In the present day, an overworked Santa faces trouble when a disgruntled elf leaves for New York and joins a struggling toy company run by a scheming businessman.",
@@ -1768,7 +1870,8 @@
     "tags": [
       "christmas",
       "santa claus"
-    ]
+    ],
+    "content_rating": "PG"
   },
   "Dumbo 1941": {
     "description": "A young circus elephant discovers that the ears others mock give him an extraordinary talent.",
@@ -1785,7 +1888,8 @@
     "tags": [
       "circus",
       "elephants"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Robin Hood 1973": {
     "description": "Robin Hood and Little John outwit Prince John and help the people of Nottingham.",
@@ -1802,7 +1906,8 @@
     "tags": [
       "robin hood",
       "outlaws"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Alice in Wonderland 1951": {
     "description": "Alice follows a white rabbit into Wonderland, where curious characters and strange rules stand between her and home.",
@@ -1820,7 +1925,8 @@
     "tags": [
       "wonderland",
       "portal fantasy"
-    ]
+    ],
+    "content_rating": "G"
   },
   "The Little Mermaid 1989": {
     "description": "A young mermaid who longs to explore the human world makes a dangerous bargain with a sea witch.",
@@ -1838,7 +1944,8 @@
     "tags": [
       "mermaids",
       "fairy tale"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Mulan 1998": {
     "description": "Mulan disguises herself as a soldier to take her father's place and defend China.",
@@ -1856,7 +1963,8 @@
     "tags": [
       "imperial china",
       "folklore"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Beauty and the Beast 1991": {
     "description": "Belle becomes a prisoner in an enchanted castle and discovers the kindness beneath the Beast's frightening exterior.",
@@ -1869,13 +1977,14 @@
       "Musical",
       "Romance"
     ],
-    "rating": 8.0,
+    "rating": 8,
     "rating_source": "IMDb",
     "studio": "Walt Disney Feature Animation",
     "tags": [
       "fairy tale",
       "enchanted castle"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Cinderella 1950": {
     "description": "With her fairy godmother's help, Cinderella slips away from her cruel stepfamily for a night at the royal ball.",
@@ -1893,7 +2002,8 @@
     "tags": [
       "fairy tale",
       "transformation"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Lady and the Tramp 1955": {
     "description": "Lady, a sheltered cocker spaniel, finds friendship and adventure with a streetwise stray.",
@@ -1910,7 +2020,8 @@
     "tags": [
       "dogs",
       "unlikely romance"
-    ]
+    ],
+    "content_rating": "G"
   },
   "Klaus": {
     "description": "A spoiled postman and a solitary toymaker bring a divided island town together by delivering gifts to its children.",
@@ -1929,6 +2040,98 @@
       "christmas",
       "unlikely friendship",
       "santa claus"
+    ],
+    "content_rating": "PG"
+  },
+  "Ocean's Eleven (2001)": {
+    "description": "An experienced thief recruits a team of specialists to stage a coordinated heist at three Las Vegas casinos.",
+    "release_date": "2001-12-07",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "content_rating": "PG-13",
+    "tags": [
+      "heist",
+      "las vegas"
+    ]
+  },
+  "Avengers: Doomsday": {
+    "description": "Heroes from different worlds confront a threat that puts their universes at risk.",
+    "release_date": "2026-12-18",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "content_rating": "PG-13",
+    "tags": [
+      "superheroes",
+      "multiverse"
+    ]
+  },
+  "Ocean's Eleven (1960)": {
+    "description": "A group of former soldiers reunites to plan a New Year's Eve casino robbery in Las Vegas.",
+    "release_date": "1960-08-10",
+    "genres": [
+      "Crime",
+      "Comedy"
+    ],
+    "content_rating": "Not Rated",
+    "tags": [
+      "heist",
+      "las vegas"
+    ]
+  },
+  "Ocean's Twelve": {
+    "description": "Danny Ocean and his team travel to Europe to pull off another series of elaborate heists after their old rival demands repayment.",
+    "release_date": "2004-12-10",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "content_rating": "PG-13",
+    "tags": [
+      "heist"
+    ]
+  },
+  "Ocean's Thirteen": {
+    "description": "Danny Ocean's crew returns to Las Vegas to take revenge on a casino owner who betrayed one of their friends.",
+    "release_date": "2007-06-08",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "content_rating": "PG-13",
+    "tags": [
+      "heist",
+      "las vegas"
+    ]
+  },
+  "Ocean's 8": {
+    "description": "Debbie Ocean assembles a team to steal a valuable necklace during the Met Gala in New York.",
+    "release_date": "2018-06-08",
+    "genres": [
+      "Crime",
+      "Comedy"
+    ],
+    "content_rating": "PG-13",
+    "tags": [
+      "heist"
+    ]
+  },
+  "Tenet": {
+    "description": "An intelligence agent investigates technology that can reverse the flow of time and becomes involved in a mission to stop a global catastrophe.",
+    "release_date": "2020-09-03",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "content_rating": "PG-13",
+    "tags": [
+      "espionage",
+      "time inversion"
     ]
   }
 }

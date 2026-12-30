@@ -2013,6 +2013,16 @@
                 <div class="detail">
 
                     <div class="detail-label">
+                        US Content Rating
+                    </div>
+                    <div class="detail-value" id="modalContentRating">Unknown</div>
+
+                </div>
+
+
+                <div class="detail">
+
+                    <div class="detail-label">
                         Audience Rating
                     </div>
                     <div class="detail-value">
@@ -2150,6 +2160,8 @@
 
 
         function renderMovieMetadata(data) {
+            document.getElementById("modalContentRating").textContent =
+                data.content_rating || "Unknown";
             document.getElementById("modalGenres").textContent =
                 data.genres?.join(", ") || "Unknown";
             document.getElementById("modalStudio").textContent =
